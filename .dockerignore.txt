@@ -1,0 +1,29 @@
+# 版本控制与密钥（不进入构建上下文）
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 本地数据与日志
+*.xlsx
+*.xls
+*.csv
+*.log
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 评估脚本和文档不参与运行，无需进入镜像
+evaluate.py
+README.md

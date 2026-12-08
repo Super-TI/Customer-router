@@ -387,7 +387,13 @@
     };
 
     messageInput.addEventListener("input", () => {
-      charCount.textContent = messageInput.value.length;
+      const length = messageInput.value.length;
+      charCount.textContent = length;
+      if (length >= 500) {
+        showError("内容已达到 500 字上限，超出部分不会被提交");
+      } else if (errorBox.textContent.includes("500 字上限")) {
+        hideError();
+      }
     });
 
     // Ctrl + Enter 快捷提交
@@ -403,7 +409,8 @@
 
       const message = messageInput.value.trim();
       if (!message) {
-        showError("请先输入客户留言内容");
+        showError("留言内容不能为空，请输入后再提交");
+        messageInput.focus();
         return;
       }
 
