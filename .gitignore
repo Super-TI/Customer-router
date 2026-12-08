@@ -1,0 +1,23 @@
+# 密钥与本地环境配置（绝不提交真实 API Key）
+.env
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 业务数据文件不上传
+*.xlsx
+*.xls
+*.csv
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
