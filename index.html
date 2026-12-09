@@ -366,7 +366,8 @@
   </main>
 
   <script>
-    const API_URL = "http://127.0.0.1:8000/api/route";
+    // 使用相对路径，前端与接口同域部署时自动跟随当前域名
+    const API_URL = "/api/route";
 
     const form = document.getElementById("routeForm");
     const messageInput = document.getElementById("message");
